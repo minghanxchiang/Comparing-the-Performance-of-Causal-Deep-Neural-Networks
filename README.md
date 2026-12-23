@@ -5,7 +5,7 @@ Causal deep neural networks ([Farrell, Liang & Misra, 2021](https://doi.org/10.3
 | Design | Study | What it tests |
 |---|---|---|
 | Randomized controlled trial | Duflo, Dupas & Kremer (2011), school tracking in Kenya | Small sample, assumptions hold by design |
-| Fuzzy regression discontinuity | Hinnerich & Pettersson-Lidbom (2014), direct vs. representative democracy in Sweden | Treatment is self-selected; the instrument has no overlap with its running variable |
+| Fuzzy regression discontinuity | Hinnerich & Pettersson-Lidbom (2014), direct vs. representative democracy in Sweden | Treatment is chosen by local governments below the cutoff; the instrument is a deterministic function of the running variable |
 
 ## Key findings
 
