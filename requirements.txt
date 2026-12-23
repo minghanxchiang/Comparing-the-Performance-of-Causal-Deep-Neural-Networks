@@ -1,0 +1,10 @@
+# Python 3.9. Pinned to the versions used to produce results/ (newer TensorFlow/pandas/numpy break causal_nets or this code)
+causal_nets @ git+https://github.com/PopovicMilica/causal_nets@685a5bf5362c83166a56031cfb6c17b68dd505a8
+tensorflow-cpu==2.8.4
+keras==2.8.0
+protobuf==3.19.6
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib
